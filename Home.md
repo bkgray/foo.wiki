@@ -1,6 +1,6 @@
 foo
 
-![Interceptors Diagram](https://raw.githubusercontent.com/wiki/bkgray/foo/whale1.jpg)
+![Whale1](https://raw.githubusercontent.com/wiki/bkgray/whale1.jpg)
 
 ![Interceptors Diagram](https://raw.githubusercontent.com/wiki/square/okhttp/interceptors@2x.png)
 
