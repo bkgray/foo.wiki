@@ -60,9 +60,7 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
     1. run the command gam info domain
     1. the configuration options will be displayed.  All API scopes will be selected by default. Choose the last option in the list (`Continue`): type its option number and press `Enter`.
     1. a browser window will open to display the confirmation screen.  
-        1. if the computer that you are running GAM on does not have a web browser, you can use a browser on another computer to complete this step.  On the other computer, enter the goo.gl short 
-
-URL that is displayed in the command line window
+        1. if the computer that you are running GAM on does not have a web browser, you can use a browser on another computer to complete this step.  On the other computer, enter the goo.gl short URL that is displayed in the command line window
     1. scroll to the bottom of the list of permissions and click `Allow`
     1. the web page will report that the authentication flow has completed.
     1. in the command line window, the GAM command will complete, and you will see information about the Google Apps domain
@@ -100,6 +98,4 @@ https://www.googleapis.com/auth/admin.directory.domain
 
 GAM is now ready for use.
 
-From time to time, Google changes one or more of the tools used in this process.  Some of the steps may change, or what you see on the screen may differ from what is shown here.  Please post a 
-
-comment in the discussion forum if you find an outdated or incorrect instruction (or just fix it - anyone can edit the wiki).
+From time to time, Google changes one or more of the tools used in this process.  Some of the steps may change, or what you see on the screen may differ from what is shown here.  Please post a comment in the discussion forum if you find an outdated or incorrect instruction (or just fix it - anyone can edit the wiki).
