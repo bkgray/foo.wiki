@@ -11,6 +11,7 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
     1. click on `Select a project` and choose `Create a project` 
 
 <img src="https://cloud.githubusercontent.com/assets/1683475/11021172/d8027044-85fe-11e5-9ad4-c048ac1c85ad.png" align="center" width="300" >
+
     1. enter a project name.  Make the name distinctive and easily identifiable as a GAM project.  The name must be between 4 and 30 characters
     1. check the box to agree to the terms and then click the `Create` button
     1. within a few second, your project will be created and the web page will switch to that project
