@@ -57,7 +57,7 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
         1. in the pop-up dialog, click `Close`
 1. Run GAM to authorize the configuration
     1. open a command line window and navigate to the folder that contains gam.exe or gam.py
-    1. run the command gam info domain
+    1. run the command `gam info domain`
     1. the configuration options will be displayed.  All API scopes will be selected by default. Choose the last option in the list (`Continue`): type its option number and press `Enter`.
     1. a browser window will open to display the confirmation screen.  
         1. if the computer that you are running GAM on does not have a web browser, you can use a browser on another computer to complete this step.  On the other computer, enter the goo.gl short URL that is displayed in the command line window
