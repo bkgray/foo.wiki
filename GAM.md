@@ -51,17 +51,17 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
         1. save the file to the same folder as GAM.exe or GAM.py and rename the file to *`client_secrets.json`*
         1. at the top of the screen, click the arrow button to return to the `Credentials` screen
     1. create oauth2service.json
-        1. click `Add credentials` and select `Service account`
-        1. select the `JSON` key type and click `Create`
-        1. a file download will start automatically.  Save the file to the same folder as GAM.exe or GAM.py and rename the file to *`oauth2service.json`*
+        1. click `Add credentials` and select `Service account` <img src="https://cloud.githubusercontent.com/assets/1683475/11021158/d7dc7a1a-85fe-11e5-8837-df3e001720a6.png" align="center" width="400" >
+        1. select the `JSON` key type and click `Create` <img src="https://cloud.githubusercontent.com/assets/1683475/11021160/d7e2d658-85fe-11e5-8186-79f6c554c56e.png" align="center" width="400" >
+        1. a file download will start automatically.  Save the file to the same folder as GAM.exe or GAM.py and rename the file to *`oauth2service.json`* <img src="https://cloud.githubusercontent.com/assets/1683475/11021163/d7eb2024-85fe-11e5-9078-a5d5ff01e3e2.png" align="center" width="400" >
         1. in the pop-up dialog, click `Close`
 1. Run GAM to authorize the configuration
     1. open a command line window and navigate to the folder that contains gam.exe or gam.py
     1. run the command `gam info domain`
-    1. the configuration options will be displayed.  All API scopes will be selected by default. Choose the last option in the list (`Continue`): type its option number and press `Enter`.
+    1. the configuration options will be displayed.  All API scopes will be selected by default. Choose the last option in the list (`Continue`): type its option number and press `Enter`. <img src="https://cloud.githubusercontent.com/assets/1683475/11021162/d7e9add4-85fe-11e5-9991-ab6605bca52d.png" align="center" width="400" >
     1. a browser window will open to display the confirmation screen.  
-        1. if the computer that you are running GAM on does not have a web browser, you can use a browser on another computer to complete this step.  On the other computer, enter the goo.gl short URL that is displayed in the command line window
-    1. scroll to the bottom of the list of permissions and click `Allow`
+        1. if the computer that you are running GAM on does not have a web browser, you can use a browser on another computer to complete this step.  On the other computer, enter the goo.gl short URL that is displayed in the command line window <img src="https://cloud.githubusercontent.com/assets/1683475/11021161/d7e8f5f6-85fe-11e5-9545-55a3ab52be21.png" align="center" width="400" >
+    1. scroll to the bottom of the list of permissions and click `Allow` <img src="https://cloud.githubusercontent.com/assets/1683475/11021164/d7eb5ce2-85fe-11e5-8e59-845f1fa7869e.png" align="center" width="400" >
     1. the web page will report that the authentication flow has completed.
     1. in the command line window, the GAM command will complete, and you will see information about the Google Apps domain
 1. Authorize the API scopes for use with GAM in the Admin Console
