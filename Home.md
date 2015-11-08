@@ -2,12 +2,6 @@
 ## This is an h2 tag
 ###### This is an h6 tag
 
-- [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> are supported
-- [x] list syntax is required (any unordered or ordered list supported)
-  - [x] this is a complete item
-- [ ] this is an incomplete item
-
-
 *This text will be italic*
 _This will also be italic_
 
@@ -49,7 +43,7 @@ html:
 
 <img src="https://cloud.githubusercontent.com/assets/1683475/11021172/d8027044-85fe-11e5-9ad4-c048ac1c85ad.png" align="right" width="300" >
 
-Another project: Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.  
+Another project: Lorem __ipsum dolor sit amet__, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.  
 
 <img src="https://cloud.githubusercontent.com/assets/4623536/8480856/0cca9682-20ae-11e5-8359-03392dcf732c.png" align="right" width="300">  
 
