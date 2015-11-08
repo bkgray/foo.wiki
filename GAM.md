@@ -75,7 +75,7 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
     1. in the Security console, click on `Show more`, then `Advanced settings`, then `Manage API client access`
     1. near the top of the screen, paste the Client ID into the field labeled `Client Name`
     1. select the entire list of API scopes below, copy it (Control/Command-C) and paste it into the field labeled `One or More API Scopes` on the Admin Console screen
-    1. click the `Authorize` button <img src="https://cloud.githubusercontent.com/assets/1683475/11021170/d7fa4e50-85fe-11e5-83f8-bfb587c7d2fb.png" align="center" width="900" >
+    1. click the `Authorize` button <img src="https://cloud.githubusercontent.com/assets/1683475/11021170/d7fa4e50-85fe-11e5-83f8-bfb587c7d2fb.png" align="center" width="900" Vspace="10" >
     1. in the list of projects and scopes, the Client ID will appear in the left column and the list of API scopes will appear in the right column <img src="https://cloud.githubusercontent.com/assets/1683475/11021171/d7ff224a-85fe-11e5-9ee4-187e757de92c.png" align="center" width="400" ><br />
         * API scopes to authorize:
 
