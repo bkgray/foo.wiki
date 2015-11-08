@@ -39,14 +39,14 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
 1. Create the Credentials files
     1. create client_secrets.json
         1. in the left side menu under `APIs and auth`, click on `Credentials`
-        1. near the top of the screen, click on `Oauth consent screen`
+        1. near the top of the screen, click on `Oauth consent screen` <img src="https://cloud.githubusercontent.com/assets/1683475/11021159/d7de9b10-85fe-11e5-8f08-8ece5e4b005a.png" align="center" width="400" >
         1. enter a _Product name_.  It can be the same project name that you used previously
-        1. at the bottom of the screen, click `Save`
-        1. in the center of the Credentials screen, click on `Add credentials` and choose `OAuth 2.0 client ID`
+        1. at the bottom of the screen, click `Save` <img src="https://cloud.githubusercontent.com/assets/1683475/11021155/d7da7dd2-85fe-11e5-96be-9805a9054e1b.png" align="center" width="400" >
+        1. in the center of the Credentials screen, click on `Add credentials` and choose `OAuth 2.0 client ID` <img src="https://cloud.githubusercontent.com/assets/1683475/11021156/d7daeef2-85fe-11e5-971d-f961f349caaa.png" align="center" width="400" >
         1. on the next screen, choose `Application type Other`, enter a name, and click `Create`.  You can use the same name as the project.  
         1. Click the `Save` button.
         1. in the pop-up confirmation window, click `OK`.  You do not need to record the client ID or client secret
-        1. on the next screen, click the name of the project
+        1. on the next screen, click the name of the project <img src="https://cloud.githubusercontent.com/assets/1683475/11021157/d7dc5c74-85fe-11e5-94c3-f151a00cf80a.png" align="center" width="400" >
         1. on the next screen, near the top of the page click on `Download JSON`
         1. save the file to the same folder as GAM.exe or GAM.py and rename the file to *`client_secrets.json`*
         1. at the top of the screen, click the arrow button to return to the `Credentials` screen
