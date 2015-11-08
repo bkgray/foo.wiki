@@ -52,7 +52,7 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
         1. at the top of the screen, click the arrow button to return to the `Credentials` screen
     1. create oauth2service.json
         1. click `Add credentials` and select `Service account` <img src="https://cloud.githubusercontent.com/assets/1683475/11021158/d7dc7a1a-85fe-11e5-8837-df3e001720a6.png" align="center" width="400" >
-        1. select the `JSON` key type and click `Create` <img src="https://cloud.githubusercontent.com/assets/1683475/11021160/d7e2d658-85fe-11e5-8186-79f6c554c56e.png" align="center" width="400" >
+        1. select the `JSON` key type and click `Create` 
         1. a file download will start automatically.  Save the file to the same folder as GAM.exe or GAM.py and rename the file to *`oauth2service.json`* <img src="https://cloud.githubusercontent.com/assets/1683475/11021163/d7eb2024-85fe-11e5-9078-a5d5ff01e3e2.png" align="center" width="400" >
         1. in the pop-up dialog, click `Close`
 1. Run GAM to authorize the configuration
