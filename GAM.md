@@ -13,11 +13,11 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
     1. check the box to agree to the terms and then click the `Create` button
     1. within a few second, your project will be created and the web page will switch to that project
 1. Authorize specific APIs to work with GAM
-    1. in the left side menu, click on `API & Auth`, and then click on `APIs`
-    1. near the top of the next window, click on `Enabled APIs`
+    1. in the left side menu, click on `API & Auth`, and then click on `APIs` <img src=""https://cloud.githubusercontent.com/assets/1683475/11021173/d805ec74-85fe-11e5-8688-3b75cba9b200.png"" align=""center"" width=""400"" >
+    1. near the top of the next window, click on `Enabled APIs` <img src=""https://cloud.githubusercontent.com/assets/1683475/11021174/d80604d4-85fe-11e5-9e0f-96163e612282.png"" align=""center"" width=""400"" >
     1. some APIs are enabled for all projects by default.  GAM does not use any of them, so disable them
-        1. at the far right of each listed API, click the `Disable` button
-        1. in the pop-up dialog, click `Disable` to confirm
+        1. at the far right of each listed API, click the `Disable` button <img src=""https://cloud.githubusercontent.com/assets/1683475/11021176/d8098adc-85fe-11e5-88b9-978c7ada7ad5.png"" align=""center"" width=""400"" >
+        1. in the pop-up dialog, click `Disable` to confirm <img src=""https://cloud.githubusercontent.com/assets/1683475/11021177/d80e77ae-85fe-11e5-8452-ee7eb00b7b0a.png"" align=""center"" width=""400"" >
         1. wait for the API to be disabled
         1. repeat for all listed APIs
     1. near the top of the page, click on `Google APIs`
