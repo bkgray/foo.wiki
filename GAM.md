@@ -3,7 +3,7 @@
 
 1. Log into Google Apps
 1. Create a Google API Project 
-    1. point your web browser to [console.developers.google.com](http://console.developers.google.com)
+    1. point your web browser to [console.developers.google.com](http://console.developers.google.com){:target="_blank"}
     1. click on Select a project and choose Create a project
     1. enter a project name.  Make the name distinctive and easily identifiable as a GAM project.  The name must be between 4 and 30 characters
     1. check the box to agree to the terms and then click the Create button
