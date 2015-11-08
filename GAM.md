@@ -76,7 +76,6 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
     1. select and copy the list of API scopes below and paste it into the field labeled `One or More API Scopes`
     1. click the `Authorize` button
     1. in the list of projects and scopes, the Client ID will appear in the left column and the list of API scopes will appear in the right column
-
         * API scopes to authorize:
 
 > ````https://www.googleapis.com/auth/calendar, 
