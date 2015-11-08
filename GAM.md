@@ -1,3 +1,7 @@
+As Kanye West said:
+> We're living the future so
+> the present is our past.
+
 1. Log into Google Apps
 1. Create a Google API Project 
     1. point your web browser to console.developers.google.com
