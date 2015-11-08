@@ -23,9 +23,9 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
     1. near the top of the page, click on `Google APIs` <img src="https://cloud.githubusercontent.com/assets/1683475/11021178/d8131796-85fe-11e5-8fd8-1bd1024ea1f8.png" align="center" width="400" >
     1. enable the APIs listed below
         1. in the search box, start typing the the first few letters of the name of an API, then click on that API
-        1. in the next screen, click on `Enable API` <img src="https://cloud.githubusercontent.com/assets/1683475/11021153/d7c38b5e-85fe-11e5-88bb-29125868d43b.png" align="center" width="400" >
+        1. in the next screen, click on `Enable API` <img src="https://cloud.githubusercontent.com/assets/1683475/11021153/d7c38b5e-85fe-11e5-88bb-29125868d43b.png" align="center" width="300" >
         1. when the screen confirms that the API is enabled, click the arrow to return to the list of all Google APIs
-        1. repeat for each API listed below <img src="https://cloud.githubusercontent.com/assets/1683475/11021154/d7d3b808-85fe-11e5-9df0-27af268ebaf4.png" align="center" width="400" >
+        1. repeat for each API listed below <img src="https://cloud.githubusercontent.com/assets/1683475/11021154/d7d3b808-85fe-11e5-9df0-27af268ebaf4.png" align="center" width="200" >
     1. near the top of the window, click on `Enabled APIs` again and verify that you have enabled all of the required APIs
         Required APIs:
         * Admin SDK
