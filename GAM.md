@@ -46,7 +46,7 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
         1. on the next screen, choose `Application type Other`, enter a name, and click `Create`.  You can use the same name as the project.  
         1. Click the `Save` button.
         1. in the pop-up confirmation window, click `OK`.  You do not need to record the client ID or client secret
-        1. on the next screen, click the name of the project <img src="https://cloud.githubusercontent.com/assets/1683475/11021157/d7dc5c74-85fe-11e5-94c3-f151a00cf80a.png" align="center" width="400" >
+        1. on the next screen, click the name of the project <img src="https://cloud.githubusercontent.com/assets/1683475/11021157/d7dc5c74-85fe-11e5-94c3-f151a00cf80a.png" align="center" width="200" >
         1. on the next screen, near the top of the page click on `Download JSON`
         1. save the file to the same folder as GAM.exe or GAM.py and rename the file to *`client_secrets.json`*
         1. at the top of the screen, click the arrow button to return to the `Credentials` screen
