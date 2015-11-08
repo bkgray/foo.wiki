@@ -59,10 +59,10 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
 1. Run GAM to authorize the configuration
     1. open a command line window and navigate to the folder that contains gam.exe or gam.py
     1. run the command `gam info domain`
-    1. the configuration options will be displayed.  All API scopes will be selected by default. Choose the last option in the list (`Continue`): type its option number and press `Enter`. <img src="https://cloud.githubusercontent.com/assets/1683475/11021162/d7e9add4-85fe-11e5-9991-ab6605bca52d.png" align="center" width="400" >
+    1. the configuration options will be displayed.  All API scopes will be selected by default. Choose the last option in the list (`Continue`): type its option number and press `Enter`. <img src="https://cloud.githubusercontent.com/assets/1683475/11021164/d7eb5ce2-85fe-11e5-8e59-845f1fa7869e.png" align="center" width="400" >
     1. a browser window will open to display the confirmation screen.  
-        1. if the computer that you are running GAM on does not have a web browser, you can use a browser on another computer to complete this step.  On the other computer, enter the goo.gl short URL that is displayed in the command line window <img src="https://cloud.githubusercontent.com/assets/1683475/11021161/d7e8f5f6-85fe-11e5-9545-55a3ab52be21.png" align="center" width="400" >
-    1. scroll to the bottom of the list of permissions and click `Allow` <img src="https://cloud.githubusercontent.com/assets/1683475/11021164/d7eb5ce2-85fe-11e5-8e59-845f1fa7869e.png" align="center" width="400" >
+        1. if the computer that you are running GAM on does not have a web browser, you can use a browser on another computer to complete this step.  On the other computer, enter the goo.gl short URL that is displayed in the command line window <img src="https://cloud.githubusercontent.com/assets/1683475/11021166/d7f32594-85fe-11e5-84f3-5b0f21cf3e98.png" align="center" width="300" >
+    1. scroll to the bottom of the list of permissions and click `Allow` <img src="https://cloud.githubusercontent.com/assets/1683475/11021165/d7ef8088-85fe-11e5-9539-655ef58d3852.png" align="center" width="400" >
     1. the web page will report that the authentication flow has completed.
     1. in the command line window, the GAM command will complete, and you will see information about the Google Apps domain
 1. Authorize the API scopes for use with GAM in the Admin Console
