@@ -41,7 +41,7 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
         1. in the left side menu under `APIs and auth`, click on `Credentials`
         1. near the top of the screen, click on `Oauth consent screen` <img src="https://cloud.githubusercontent.com/assets/1683475/11021159/d7de9b10-85fe-11e5-8f08-8ece5e4b005a.png" align="center" width="400"  Vspace="5" >
         1. enter a _Product name_.  It can be the same project name that you used previously
-<img src="https://cloud.githubusercontent.com/assets/1683475/11021155/d7da7dd2-85fe-11e5-96be-9805a9054e1b.png" align="center" width="200"  Vspace="5" >
+<img src="https://cloud.githubusercontent.com/assets/1683475/11021155/d7da7dd2-85fe-11e5-96be-9805a9054e1b.png" align="center" width="400"  Vspace="5" >
         1. at the bottom of the screen, click `Save` 
         1. in the center of the Credentials screen, click on `Add credentials` and choose `OAuth 2.0 client ID` <img src="https://cloud.githubusercontent.com/assets/1683475/11021156/d7daeef2-85fe-11e5-971d-f961f349caaa.png" align="center" width="400"  Vspace="5" >
         1. on the next screen, choose `Application type Other`, enter a name, and click `Create`.  You can use the same name as the project.  
@@ -54,7 +54,7 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
     1. create oauth2service.json
         1. click `Add credentials` and select `Service account` <img src="https://cloud.githubusercontent.com/assets/1683475/11021163/d7eb2024-85fe-11e5-9078-a5d5ff01e3e2.png" align="center" width="400"  Vspace="5" >
         1. select the `JSON` key type and click `Create` <img src="https://cloud.githubusercontent.com/assets/1683475/11021162/d7e9add4-85fe-11e5-9991-ab6605bca52d.png" align="center" width="300"  Vspace="5" >
-        1. a file download will start automatically.  Save the file to the same folder as GAM.exe or GAM.py and rename the file to *`oauth2service.json`* <img src="https://cloud.githubusercontent.com/assets/1683475/11021161/d7e8f5f6-85fe-11e5-9545-55a3ab52be21.png" align="center" width="300"  Vspace="5" >
+        1. a file download will start automatically.  Save the file to the same folder as GAM.exe or GAM.py and rename the file to *`oauth2service.json`* <img src="https://cloud.githubusercontent.com/assets/1683475/11021161/d7e8f5f6-85fe-11e5-9545-55a3ab52be21.png" align="center" width="200"  Vspace="5" >
         1. in the pop-up dialog, click `Close`
 1. Run GAM to authorize the configuration
     1. open a command line window and navigate to the folder that contains gam.exe or gam.py
