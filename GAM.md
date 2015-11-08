@@ -1,5 +1,5 @@
 Scopes:
-> `https://www.googleapis.com/auth/calendar, https://mail.google.com/,https://www.googleapis.com/auth/activity, https://www.googleapis.com/auth/drive, 
+>`https://www.googleapis.com/auth/calendar, https://mail.google.com/,https://www.googleapis.com/auth/activity, https://www.googleapis.com/auth/drive, 
 https://www.googleapis.com/auth/plus.login,
 https://www.googleapis.com/auth/plus.me,
 https://www.googleapis.com/auth/siteverification, 
