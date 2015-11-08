@@ -68,15 +68,15 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
 1. Authorize the API scopes for use with GAM in the Admin Console
     1. in the Developer’s console [console.developers.google.com](http://console.developers.google.com), in the left side menu click on `APIs and auth`, and then click on `Credentials`
     1. select to the project you just created
-    1. select the `Client ID` and copy it (Control/Command-C).  The Client ID is a long string that ends in `.googleusercontent.com`
+    1. select the `Client ID` and copy it (Control/Command-C).  The Client ID is a long string that ends in `.googleusercontent.com` <img src="https://cloud.githubusercontent.com/assets/1683475/11021168/d7f824cc-85fe-11e5-98fa-5d6b660cc064.png" align="center" width="700" >
     1. log into Google Apps using a domain super-admin account
     1. go to the [Gogle Apps Admin Console](http://admin.google.com)
-    1. click the `Security` icon
+    1. click the `Security` icon <img src="https://cloud.githubusercontent.com/assets/1683475/11021167/d7f83318-85fe-11e5-8e82-554c35742f43.png" align="center" width="200" >
     1. in the Security console, click on `Show more`, then `Advanced settings`, then `Manage API client access`
     1. near the top of the screen, paste the Client ID into the field labeled `Client Name`
     1. select the entire list of API scopes below, copy it (Control/Command-C) and paste it into the field labeled `One or More API Scopes` on the Admin Console screen
-    1. click the `Authorize` button
-    1. in the list of projects and scopes, the Client ID will appear in the left column and the list of API scopes will appear in the right column
+    1. click the `Authorize` button <img src="https://cloud.githubusercontent.com/assets/1683475/11021170/d7fa4e50-85fe-11e5-83f8-bfb587c7d2fb.png" align="center" width="700" >
+    1. in the list of projects and scopes, the Client ID will appear in the left column and the list of API scopes will appear in the right column <img src="https://cloud.githubusercontent.com/assets/1683475/11021171/d7ff224a-85fe-11e5-9ee4-187e757de92c.png" align="center" width="400" >
         * API scopes to authorize:
 
 > ````https://www.googleapis.com/auth/calendar, 
