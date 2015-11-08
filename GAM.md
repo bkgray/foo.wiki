@@ -71,10 +71,10 @@
     1. click the Authorize button
     1. in the list of projects and scopes, the Client ID will appear in the left column and the list of API scopes will appear in the right column
         # API scopes to authorize:
->`https://www.googleapis.com/auth/calendar, https://mail.google.com/,https://www.googleapis.com/auth/activity, https://www.googleapis.com/auth/drive, 
-https://www.googleapis.com/auth/plus.login,
-https://www.googleapis.com/auth/plus.me,
-https://www.googleapis.com/auth/siteverification, 
+> `https://www.googleapis.com/auth/calendar, https://mail.google.com/,https://www.googleapis.com/auth/activity, > > https://www.googleapis.com/auth/drive, 
+> https://www.googleapis.com/auth/plus.login,
+> https://www.googleapis.com/auth/plus.me,
+> https://www.googleapis.com/auth/siteverification, 
 https://www.googleapis.com/auth/cloudprint,
 https://www.googleapis.com/auth/classroom.rosters, 
 https://www.googleapis.com/auth/classroom.courses,
