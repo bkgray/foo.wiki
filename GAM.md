@@ -79,7 +79,8 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
     1. in the list of projects and scopes, the Client ID will appear in the left column and the list of API scopes will appear in the right column <img src="https://cloud.githubusercontent.com/assets/1683475/11021171/d7ff224a-85fe-11e5-9ee4-187e757de92c.png" align="center" width="400"  Vspace="5" >
         * API scopes to authorize:
 
-> ````https://www.googleapis.com/auth/calendar, 
+> ````
+https://www.googleapis.com/auth/calendar, 
 https://mail.google.com/, 
 https://www.googleapis.com/auth/activity, 
 https://www.googleapis.com/auth/drive, 
