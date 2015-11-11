@@ -11,7 +11,8 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
         * these instructions are for the newest version of the Developer's console.  In some domains, it may still be the "beta" version
     1. click on `Select a project` and choose `Create a project` ![gam-31](https://cloud.githubusercontent.com/assets/1683475/11098097/51366f22-8868-11e5-929a-601fa481fcc4.png)
     1. enter a project name.  Make the name distinctive and easily identifiable as a GAM project.  The name must be between 4 and 30 characters ![gam02](https://cloud.githubusercontent.com/assets/1683475/11096331/07cda872-885f-11e5-9061-f7db2e18183b.png)
-    1. check the box to agree to the terms and then click the `Create` button
+    1. if required, select an email preference and check the box to agree to the terms 
+    1. click the `Create` button
     1. within a few second, your project will be created and the web page will switch to that project
 1. Authorize specific APIs to work with GAM
     1. in the center of the screen, click on `Enable and manage APIs` ![gam-33](https://cloud.githubusercontent.com/assets/1683475/11098098/5136c472-8868-11e5-9f11-31af28aafb16.png)
