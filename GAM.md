@@ -94,10 +94,10 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
         1. in the Developer’s console [console.developers.google.com](http://console.developers.google.com), in the left side menu click on `Credentials`
         1. select to the project you just created
         1. in the `OAuth 2 client IDs` section, click and drag to select the `Client ID` and copy it (Control/Command-C).  The Client ID is a long string that ends in `.googleusercontent.com` 
-![gam-41](https://cloud.githubusercontent.com/assets/1683475/11099925/d6e57b9e-8873-11e5-914e-6be3b72e1325.png)
+![gam-40](https://cloud.githubusercontent.com/assets/1683475/11099926/d6e6c710-8873-11e5-9cd4-5003218684da.png)
         1. in another browser window or tab, log into Google Apps using a domain super-admin account
         1. go to the [Gogle Apps Admin Console](http://admin.google.com)
-        1. click the `Security` icon 
+        1. click the `Security` icon  
 ![gam23](https://cloud.githubusercontent.com/assets/1683475/11096322/07bd8492-885f-11e5-9365-55a2dead8455.png)
         1. in the Security console, click on `Show more`, then `Advanced settings`, then `Manage API client access`
         1. near the top of the screen, paste the Client ID into the field labeled `Client Name`
@@ -109,8 +109,9 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
     1. Authorize scopes for the service account
         1. in the Developer's Console, return to the screen with the project's credentials listed
         1. in the Service Account section, click on the service account
-![gam-42](https://cloud.githubusercontent.com/assets/1683475/11099924/d6e525c2-8873-11e5-82fe-eb33f3a6f5d6.png)
+![gam-41](https://cloud.githubusercontent.com/assets/1683475/11099925/d6e57b9e-8873-11e5-914e-6be3b72e1325.png)
         1. in the next screen, click and drag to select the Service Account's client ID and copy it (Control/Command-C).  The client ID is a long string of text ending in `.googleusercontent.com` (but is not the same client ID as the OAuth client ID)
+![gam-42](https://cloud.githubusercontent.com/assets/1683475/11099924/d6e525c2-8873-11e5-82fe-eb33f3a6f5d6.png)
         1. switch to the Admin Console and paste the client ID into the field labeld `Client Name`
         1. select the entire list of _API scopes - Service Account_ below, copy it (Control/Command-C) and paste it into the field labeled `One or More API Scopes` on the Admin Console screen
         1. click the `Authorize` button 
