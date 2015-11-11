@@ -125,6 +125,7 @@ https://www.googleapis.com/auth/admin.datatransfer,
 https://www.googleapis.com/auth/admin.directory.customer, 
 https://www.googleapis.com/auth/admin.directory.domain
 ````
+
     1. Authorize scopes for the service account
         1. aaa
         1. aaa
