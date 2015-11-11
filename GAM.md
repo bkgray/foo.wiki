@@ -91,28 +91,32 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
     1. in the command line window, the GAM command will complete, and you will see information about the Google Apps domain
 1. Authorize the API scopes for use with GAM in the Admin Console
     1. Authorize scopes for OAuth2
-        1. in the Developer’s console [console.developers.google.com](http://console.developers.google.com), in the left side menu click on `APIs and auth`, and then click on `Credentials`
+        1. in the Developer’s console [console.developers.google.com](http://console.developers.google.com), in the left side menu click on `Credentials`
         1. select to the project you just created
-        1. select the `Client ID` and copy it (Control/Command-C).  The Client ID is a long string that ends in `.googleusercontent.com` 
-![gam24](https://cloud.githubusercontent.com/assets/1683475/11096325/07c04498-885f-11e5-80af-b9a094520de3.png)
-        1. log into Google Apps using a domain super-admin account
+        1. in the `OAuth 2 client IDs` section, click and drag to select the `Client ID` and copy it (Control/Command-C).  The Client ID is a long string that ends in `.googleusercontent.com` 
+![gam-41](https://cloud.githubusercontent.com/assets/1683475/11099925/d6e57b9e-8873-11e5-914e-6be3b72e1325.png)
+        1. in another browser window or tab, log into Google Apps using a domain super-admin account
         1. go to the [Gogle Apps Admin Console](http://admin.google.com)
         1. click the `Security` icon 
 ![gam23](https://cloud.githubusercontent.com/assets/1683475/11096322/07bd8492-885f-11e5-9365-55a2dead8455.png)
         1. in the Security console, click on `Show more`, then `Advanced settings`, then `Manage API client access`
         1. near the top of the screen, paste the Client ID into the field labeled `Client Name`
-        1. select the entire list of API scopes below, copy it (Control/Command-C) and paste it into the field labeled `One or More API Scopes` on the Admin Console screen
+        1. select the entire list of _API scopes - OAuth2_ below, copy it (Control/Command-C) and paste it into the field labeled `One or More API Scopes` on the Admin Console screen
         1. click the `Authorize` button 
 ![gam26](https://cloud.githubusercontent.com/assets/1683475/11096329/07c82474-885f-11e5-9741-90121987b508.png)
         1. in the list of projects and scopes, the Client ID will appear in the left column and the list of API scopes will appear in the right column 
 ![gam27](https://cloud.githubusercontent.com/assets/1683475/11096328/07c8fe30-885f-11e5-8db3-62cdd06bd626.png)
     1. Authorize scopes for the service account
-        1. aaa
-        1. aaa
-        1. aaa
+        1. in the Developer's Console, return to the screen with the project's credentials listed
+        1. in the Service Account section, click on the service account
+![gam-42](https://cloud.githubusercontent.com/assets/1683475/11099924/d6e525c2-8873-11e5-82fe-eb33f3a6f5d6.png)
+        1. in the next screen, click and drag to select the Service Account's client ID and copy it (Control/Command-C).  The client ID is a long string of text ending in `.googleusercontent.com` (but is not the same client ID as the OAuth client ID)
+        1. switch to the Admin Console and paste the client ID into the field labeld `Client Name`
+        1. select the entire list of _API scopes - Service Account_ below, copy it (Control/Command-C) and paste it into the field labeled `One or More API Scopes` on the Admin Console screen
+        1. click the `Authorize` button 
 
 
-API scopes to authorize - OAuth2:
+API scopes - OAuth2:
 
 ````
 https://www.googleapis.com/auth/calendar, 
@@ -132,12 +136,13 @@ https://www.googleapis.com/auth/admin.directory.customer,
 https://www.googleapis.com/auth/admin.directory.domain
 ````
 
-API scopes to authorize - Service Account:
+API scopes - Service Account:
 
 ````
-https://www.googleapis.com/auth/admin.datatransfer, 
-https://www.googleapis.com/auth/admin.directory.customer, 
-https://www.googleapis.com/auth/admin.directory.domain
+https://mail.google.com/,
+https://www.googleapis.com/auth/activity,
+https://www.googleapis.com/auth/calendar,
+https://www.googleapis.com/auth/drive
 ````
 
 
