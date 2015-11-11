@@ -5,7 +5,7 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
 
 ## Steps
 
-1. Log into Google Apps
+1. Log into Google Apps. The account does not need to be in your Google Apps domain or have any special rights.
 1. Create a Google API Project 
     1. point your web browser to [console.developers.google.com](http://console.developers.google.com)
         * these instructions are for the newest version of the Developer's console.  In some domains, it may still be the "beta" version
