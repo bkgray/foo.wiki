@@ -8,12 +8,12 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
 1. Log into Google Apps
 1. Create a Google API Project 
     1. point your web browser to [console.developers.google.com](http://console.developers.google.com)
-    1. click on `Select a project` and choose `Create a project` ![gam01](https://cloud.githubusercontent.com/assets/1683475/11096327/07c89c6a-885f-11e5-8ada-49eb70b14b12.png)
+    1. click on `Select a project` and choose `Create a project` ![gam-31](https://cloud.githubusercontent.com/assets/1683475/11098097/51366f22-8868-11e5-929a-601fa481fcc4.png)
     1. enter a project name.  Make the name distinctive and easily identifiable as a GAM project.  The name must be between 4 and 30 characters ![gam02](https://cloud.githubusercontent.com/assets/1683475/11096331/07cda872-885f-11e5-9061-f7db2e18183b.png)
     1. check the box to agree to the terms and then click the `Create` button
     1. within a few second, your project will be created and the web page will switch to that project
 1. Authorize specific APIs to work with GAM
-    1. in the left side menu, click on `API & Auth`, and then click on `APIs` ![gam03](https://cloud.githubusercontent.com/assets/1683475/11096330/07caf00a-885f-11e5-9e1e-149c547c9154.png)
+    1. in the center of the screen, click on `Enable and manage APIs` ![gam-33](https://cloud.githubusercontent.com/assets/1683475/11098098/5136c472-8868-11e5-9f11-31af28aafb16.png)
     1. near the top of the next window, click on `Enabled APIs` ![gam04](https://cloud.githubusercontent.com/assets/1683475/11096332/07cf5492-885f-11e5-9793-3fc0651a0e31.png)
     1. some APIs are enabled for all projects by default.  GAM does not use any of them, so disable them
         1. at the far right of each listed API, click the `Disable` button ![gam05](https://cloud.githubusercontent.com/assets/1683475/11096333/07d4dcc8-885f-11e5-974e-80e374e98fc2.png)
@@ -39,13 +39,13 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
 1. Create the Credentials files
     1. create client_secrets.json
         1. in the left side menu under `APIs and auth`, click on `Credentials`
-        1. near the top of the screen, click on `Oauth consent screen` ![gam10](https://cloud.githubusercontent.com/assets/1683475/11096308/07a3a77a-885f-11e5-80d5-fc1467f4c60b.png)
-        1. enter a _Product name_.  It can be the same project name that you used previously
-![gam11](https://cloud.githubusercontent.com/assets/1683475/11096312/07a61654-885f-11e5-9697-cb581fe094fe.png)
+        1. in the center of the screen, click on `Add credentials` ![gam-34](https://cloud.githubusercontent.com/assets/1683475/11098099/5138024c-8868-11e5-8749-fe996366a2d9.png)
+        1. you will be prompted to enter a product name on the consent screen.  Click the `Configure consent screen` button ![gam-35](https://cloud.githubusercontent.com/assets/1683475/11098100/51467d40-8868-11e5-8511-62086b45ac1c.png)
+        1. enter a _Product name_.  It can be the same project name that you used previously ![gam11](https://cloud.githubusercontent.com/assets/1683475/11096312/07a61654-885f-11e5-9697-cb581fe094fe.png)
         1. at the bottom of the screen, click `Save` 
         1. in the center of the Credentials screen, click on `Add credentials` and choose `OAuth 2.0 client ID` ![gam12](https://cloud.githubusercontent.com/assets/1683475/11096315/07b0ce00-885f-11e5-86dc-b84d3c2e94c5.png)
-        1. on the next screen, choose `Application type Other`, enter a name, and click `Create`.  
-        1. in the next window, enter a name for the client.  You can use the same name as the project.  ![gam14](https://cloud.githubusercontent.com/assets/1683475/11096314/07b00e02-885f-11e5-945e-3d9b2dfdc7b5.png)
+        1. on the next screen, choose `Application type Other`, enter a name, and click `Create`. ![gam-36](https://cloud.githubusercontent.com/assets/1683475/11098096/5134ff2a-8868-11e5-9f20-1c36b8720bf1.png) 
+        1. in the next window, enter a name for the client.  You can use the same name as the project. ![gam-37](https://cloud.githubusercontent.com/assets/1683475/11098095/5133dc44-8868-11e5-9025-deb568d793db.png)
         1. click the `Save` button.
         1. in the pop-up confirmation window, click `OK`.  You do not need to record the client ID or client secret
         1. on the next screen, click the name of the project ![gam13](https://cloud.githubusercontent.com/assets/1683475/11096316/07b12562-885f-11e5-9d9a-d6c7721f1b2d.png)
