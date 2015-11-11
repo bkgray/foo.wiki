@@ -44,8 +44,9 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
 ![gam11](https://cloud.githubusercontent.com/assets/1683475/11096312/07a61654-885f-11e5-9697-cb581fe094fe.png)
         1. at the bottom of the screen, click `Save` 
         1. in the center of the Credentials screen, click on `Add credentials` and choose `OAuth 2.0 client ID` ![gam12](https://cloud.githubusercontent.com/assets/1683475/11096315/07b0ce00-885f-11e5-86dc-b84d3c2e94c5.png)
-        1. on the next screen, choose `Application type Other`, enter a name, and click `Create`.  You can use the same name as the project.  ![gam14](https://cloud.githubusercontent.com/assets/1683475/11096314/07b00e02-885f-11e5-945e-3d9b2dfdc7b5.png)
-        1. Click the `Save` button.
+        1. on the next screen, choose `Application type Other`, enter a name, and click `Create`.  
+        1. in the next window, enter a name for the client.  You can use the same name as the project.  ![gam14](https://cloud.githubusercontent.com/assets/1683475/11096314/07b00e02-885f-11e5-945e-3d9b2dfdc7b5.png)
+        1. click the `Save` button.
         1. in the pop-up confirmation window, click `OK`.  You do not need to record the client ID or client secret
         1. on the next screen, click the name of the project ![gam13](https://cloud.githubusercontent.com/assets/1683475/11096316/07b12562-885f-11e5-9d9a-d6c7721f1b2d.png)
         1. on the next screen, near the top of the page click on `Download JSON`
