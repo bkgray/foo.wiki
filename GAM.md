@@ -40,7 +40,7 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
         * Groups Settings API
 1. Create the Credentials files
     1. create client_secrets.json
-        1. in the left side menu under `APIs and auth`, click on `Credentials`
+        1. in the left side menu, click on `Credentials`
         1. in the center of the screen, click on `Add credentials` ![gam-34](https://cloud.githubusercontent.com/assets/1683475/11098099/5138024c-8868-11e5-8749-fe996366a2d9.png)
         1. you will be prompted to enter a product name on the consent screen.  Click the `Configure consent screen` button ![gam-35](https://cloud.githubusercontent.com/assets/1683475/11098100/51467d40-8868-11e5-8511-62086b45ac1c.png)
         1. enter a _Product name_.  It can be the same project name that you used previously ![gam11](https://cloud.githubusercontent.com/assets/1683475/11096312/07a61654-885f-11e5-9697-cb581fe094fe.png)
