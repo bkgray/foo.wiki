@@ -42,7 +42,8 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
 1. Create the Credentials files
     1. create client_secrets.json
         1. in the left side menu, click on `Credentials`
-        1. in the center of the screen, click on `Add credentials` and choose OAuth 2.0 client ID ![gam12](https://cloud.githubusercontent.com/assets/1683475/11096315/07b0ce00-885f-11e5-86dc-b84d3c2e94c5.png)
+        1. in the center of the screen, click on `Add credentials` and choose OAuth 2.0 client ID  
+![gam12](https://cloud.githubusercontent.com/assets/1683475/11096315/07b0ce00-885f-11e5-86dc-b84d3c2e94c5.png)
         1. you will be prompted to enter a product name on the consent screen.  Click the `Configure consent screen` button ![gam-35](https://cloud.githubusercontent.com/assets/1683475/11098100/51467d40-8868-11e5-8511-62086b45ac1c.png)
         1. enter a _Product name_.  It can be the same project name that you used previously ![gam11](https://cloud.githubusercontent.com/assets/1683475/11096312/07a61654-885f-11e5-9697-cb581fe094fe.png)
         1. at the bottom of the screen, click `Save` 
