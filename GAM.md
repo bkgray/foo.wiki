@@ -112,7 +112,7 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
         1. aaa
 
 
-        * API scopes to authorize - OAuth2:
+API scopes to authorize - OAuth2:
 
 ````
 https://www.googleapis.com/auth/calendar, 
@@ -127,6 +127,14 @@ https://www.googleapis.com/auth/classroom.rosters,
 https://www.googleapis.com/auth/classroom.courses, 
 https://www.googleapis.com/auth/classroom.profile.emails, 
 https://www.googleapis.com/auth/classroom.profile.photos, 
+https://www.googleapis.com/auth/admin.datatransfer, 
+https://www.googleapis.com/auth/admin.directory.customer, 
+https://www.googleapis.com/auth/admin.directory.domain
+````
+
+API scopes to authorize - Service Account:
+
+````
 https://www.googleapis.com/auth/admin.datatransfer, 
 https://www.googleapis.com/auth/admin.directory.customer, 
 https://www.googleapis.com/auth/admin.directory.domain
