@@ -106,9 +106,15 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
 ![gam26](https://cloud.githubusercontent.com/assets/1683475/11096329/07c82474-885f-11e5-9741-90121987b508.png)
         1. in the list of projects and scopes, the Client ID will appear in the left column and the list of API scopes will appear in the right column 
 ![gam27](https://cloud.githubusercontent.com/assets/1683475/11096328/07c8fe30-885f-11e5-8db3-62cdd06bd626.png)
-        * API scopes to authorize:
+    1. Authorize scopes for the service account
+        1. aaa
+        1. aaa
+        1. aaa
 
-> ````
+
+        * API scopes to authorize - OAuth2:
+
+````
 https://www.googleapis.com/auth/calendar, 
 https://mail.google.com/, 
 https://www.googleapis.com/auth/activity, 
@@ -126,10 +132,6 @@ https://www.googleapis.com/auth/admin.directory.customer,
 https://www.googleapis.com/auth/admin.directory.domain
 ````
 
-    1. Authorize scopes for the service account
-        1. aaa
-        1. aaa
-        1. aaa
 
 
 GAM is now ready for use.
