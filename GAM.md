@@ -45,7 +45,6 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
         1. you will be prompted to enter a product name on the consent screen.  Click the `Configure consent screen` button ![gam-35](https://cloud.githubusercontent.com/assets/1683475/11098100/51467d40-8868-11e5-8511-62086b45ac1c.png)
         1. enter a _Product name_.  It can be the same project name that you used previously ![gam11](https://cloud.githubusercontent.com/assets/1683475/11096312/07a61654-885f-11e5-9697-cb581fe094fe.png)
         1. at the bottom of the screen, click `Save` 
-        1. in the center of the Credentials screen, click on `Add credentials` and choose `OAuth 2.0 client ID` ![gam12](https://cloud.githubusercontent.com/assets/1683475/11096315/07b0ce00-885f-11e5-86dc-b84d3c2e94c5.png)
         1. on the next screen, choose `Application type Other`, enter a name, and click `Create`. ![gam-36](https://cloud.githubusercontent.com/assets/1683475/11098096/5134ff2a-8868-11e5-9f20-1c36b8720bf1.png) 
         1. in the next window, enter a name for the client.  You can use the same name as the project. ![gam-37](https://cloud.githubusercontent.com/assets/1683475/11098095/5133dc44-8868-11e5-9025-deb568d793db.png)
         1. click the `Save` button.
