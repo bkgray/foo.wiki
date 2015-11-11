@@ -26,8 +26,7 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
         1. in the next screen, click on `Enable API` ![gam08](https://cloud.githubusercontent.com/assets/1683475/11096310/07a599a4-885f-11e5-9896-23364582e79a.png)
         1. when the screen confirms that the API is enabled, click the arrow to return to the list of all Google APIs
         1. repeat for each API listed below 
-    1. near the top of the window, click on `Enabled APIs` again and verify that you have enabled all of the required APIs 
-![gam09](https://cloud.githubusercontent.com/assets/1683475/11096313/07a72ae4-885f-11e5-8041-861e48f60af0.png)
+    1. near the top of the window, click on `Enabled APIs` again and verify that you have enabled all of the required APIs ![gam09](https://cloud.githubusercontent.com/assets/1683475/11096313/07a72ae4-885f-11e5-8041-861e48f60af0.png)
     1. Required APIs:
         * Admin SDK
         * Apps Activity API
@@ -45,12 +44,12 @@ See these [YouTube videos](https://goo.gl/slo06E) for a demonstration of the pro
 ![gam11](https://cloud.githubusercontent.com/assets/1683475/11096312/07a61654-885f-11e5-9697-cb581fe094fe.png)
         1. at the bottom of the screen, click `Save` 
         1. in the center of the Credentials screen, click on `Add credentials` and choose `OAuth 2.0 client ID` ![gam12](https://cloud.githubusercontent.com/assets/1683475/11096315/07b0ce00-885f-11e5-86dc-b84d3c2e94c5.png)
-        1. on the next screen, choose `Application type Other`, enter a name, and click `Create`.  You can use the same name as the project.  
+        1. on the next screen, choose `Application type Other`, enter a name, and click `Create`.  You can use the same name as the project.  ![gam14](https://cloud.githubusercontent.com/assets/1683475/11096314/07b00e02-885f-11e5-945e-3d9b2dfdc7b5.png)
         1. Click the `Save` button.
         1. in the pop-up confirmation window, click `OK`.  You do not need to record the client ID or client secret
         1. on the next screen, click the name of the project ![gam13](https://cloud.githubusercontent.com/assets/1683475/11096316/07b12562-885f-11e5-9d9a-d6c7721f1b2d.png)
         1. on the next screen, near the top of the page click on `Download JSON`
-        1. save the file to the same folder as GAM.exe or GAM.py and rename the file to *`client_secrets.json`*
+        1. save the file to the same folder as GAM.exe or GAM.py and rename the file to *`client_secrets.json`* ![gam15](https://cloud.githubusercontent.com/assets/1683475/11096317/07b2dac4-885f-11e5-9283-bd7cc7141aff.png)
         1. at the top of the screen, click the arrow button to return to the `Credentials` screen
     1. create oauth2service.json
         1. click `Add credentials` and select `Service account` ![gam17](https://cloud.githubusercontent.com/assets/1683475/11096318/07b2f450-885f-11e5-9597-c71cdcf13ecf.png)
