@@ -1,35 +1,169 @@
-[GitHub](http://github.com)
 
-I think you should use an `<addr>` element here instead.
+## Creating the client\_secrets.json and oauth2service.json files for GAM
+To use GAM, you need to create your own client\_secrets.json and oauth2service.json files. These give you your own personal quota of API requests.
 
-First Header | Second Header
------------- | -------------
-Content from cell 1 | Content from cell 2
-Content in the first column | Content in the second column
+## Steps
 
-html:
+1. Enable API access to the domain
+    1. This step requires a domain super-admin account or an account with delegated Security rights
+        1. in the domain's Admin Console, go to the `Security` section, then click on `API reference`
+![gam-30](https://cloud.githubusercontent.com/assets/1683475/11548007/02d69214-991e-11e5-8595-3ea6083776ab.png)
+        1. if API access is not already enabled
+            1. click to check the box for `Enable API access`
+            1. click the `Save` button
+1. Log into Google Apps. The account does not need to be in your Google Apps domain or have any special rights.
+1. Create a Google API Project 
+    1. point your web browser to [console.developers.google.com](http://console.developers.google.com)
+    1. click on the drop-down menu near the top right of the screen.  Depending on your previous activity in the Developer's console, the selector may read `Select a project`, `Create a project`, or it may show the name of a recently accessed project.  In the menu, choose `Create a project...` 
+![gam-31](https://cloud.githubusercontent.com/assets/1683475/11098097/51366f22-8868-11e5-929a-601fa481fcc4.png)
+    1. enter a project name.  Make the name distinctive and easily identifiable as a GAM project.  The name must be between 4 and 30 characters 
+![gam02](https://cloud.githubusercontent.com/assets/1683475/11096331/07cda872-885f-11e5-9061-f7db2e18183b.png)
+    1. if required, select an email preference and check the box to agree to the terms 
+    1. click the `Create` button
+    1. within a few second, your project will be created and the web page will switch to that project
+1. Authorize specific APIs to work with GAM
+    1. near the top of the next screen, click on `Enabled APIs` 
+![gam04](https://cloud.githubusercontent.com/assets/1683475/11096332/07cf5492-885f-11e5-9793-3fc0651a0e31.png)
+    1. some APIs are enabled for all projects by default.  GAM does not use any of them, so disable them
+        1. at the far right of each listed API, click the `Disable` button 
+![gam05](https://cloud.githubusercontent.com/assets/1683475/11096333/07d4dcc8-885f-11e5-974e-80e374e98fc2.png)
+        1. in the pop-up dialog, click `Disable` to confirm 
+![gam06](https://cloud.githubusercontent.com/assets/1683475/11096311/07a59c42-885f-11e5-802a-08beea16ffa3.png)
+        1. repeat for all listed APIs
+        1. wait for all of the APIs to be disabled
+    1. near the top of the page, click on `Google APIs` 
+![gam07](https://cloud.githubusercontent.com/assets/1683475/11096309/07a487f8-885f-11e5-99ef-487cdfdeb496.png)
+    1. enable the APIs listed below
+        1. in the search box, start typing the the first few letters of the name of an API, then click on that API
+        1. in the next screen, click on `Enable API` 
+![gam08](https://cloud.githubusercontent.com/assets/1683475/11096310/07a599a4-885f-11e5-9896-23364582e79a.png)
+        1. when the screen confirms that the API is enabled, click the arrow to return to the list of all Google APIs
+        1. repeat for each API listed below 
+    1. near the top of the window, click on `Enabled APIs` again and verify that you have enabled all of the required APIs  
+![gam09](https://cloud.githubusercontent.com/assets/1683475/11096313/07a72ae4-885f-11e5-8041-861e48f60af0.png)
+    1. Required APIs:
+        * Admin SDK
+        * Apps Activity API
+        * Calendar API
+        * Drive API
+        * Enterprise License Manager API
+        * Gmail API
+        * Google Classroom API (Google for Education domains only)
+        * Groups Settings API
+1. Create the Credentials files
+    1. create client_secrets.json
+        1. in the left side menu, click on `Credentials`
+        1. in the top menu, click on `OAuth consent screen`
+![gam-50](https://cloud.githubusercontent.com/assets/1683475/11798257/d2af222a-a28e-11e5-90dd-67e3dbbe3123.png)
+        1. enter a _Product name_.  It can be the same project name that you used previously  
+![gam11](https://cloud.githubusercontent.com/assets/1683475/11096312/07a61654-885f-11e5-9697-cb581fe094fe.png)
+        1. at the bottom of the screen, click `Save` 
+        1. on the next screen, in the center of the screen, click on `Create credentials` and choose `OAuth client ID`
+![gam-51](https://cloud.githubusercontent.com/assets/1683475/11798260/d2b8b9b6-a28e-11e5-8228-9812fe53ac95.png)     
+        1. on the next screen, change the `Application type` to `Other`, enter a name, and click `Create`.  
+![gam-36](https://cloud.githubusercontent.com/assets/1683475/11098096/5134ff2a-8868-11e5-9f20-1c36b8720bf1.png) 
+        1. click the `Save` button.
+        1. in the pop-up confirmation window, click `OK`.  You do not need to record the client ID or client secret
+        1. on the next screen, you will see a section labeled `OAuth 2.0 client IDs`.  The client you just created will be listed. The `Type` column will say `Other`.
+![gam-52](https://cloud.githubusercontent.com/assets/1683475/11798262/d2bd882e-a28e-11e5-9c4d-6e258263c2c9.png)
+        1. at the far right of the line, click the download button. 
+        1. save the file to the same folder as GAM.exe or GAM.py and rename the file to *`client_secrets.json`*.  
+![gam15](https://cloud.githubusercontent.com/assets/1683475/11096317/07b2dac4-885f-11e5-9283-bd7cc7141aff.png)
+    1. create oauth2service.json
+        1. near the top left of the screen, click on the `Create credentials` button and select `Service account key` 
+![gam-56](https://cloud.githubusercontent.com/assets/1683475/11798254/d2ab70e4-a28e-11e5-8467-b88b2939eccf.png)
+        1. under the label `Service account`, click the menu and select `New service account`.
+        1. enter a name for the service account.  It can be the same name as the project.
+        1. select the `JSON` key type 
+        1. click the `Create` button
+![gam-57](https://cloud.githubusercontent.com/assets/1683475/11798258/d2afd224-a28e-11e5-9d0e-64466ef3348f.png)
+        1. a file download will start automatically.  Save the file to the same folder as GAM.exe or GAM.py and rename the file to *`oauth2service.json`* 
+![gam19](https://cloud.githubusercontent.com/assets/1683475/11096321/07bd277c-885f-11e5-9aeb-07df368265e2.png)
+        1. in the pop-up dialog, click `Close`
+    1. There are now two sections in the screen - `OAuth 2.0 client IDs` and `Service account keys`.  At the far right of the `Service account keys` section, click on `Manage service accounts`.
+        1. on the next screen, find the line with the name of the service account you just created.  At the far right of that line, click on the 3-dots button and select `Edit`.
+        1. in the pop-up dialog, check the box to `Enable Google Apps Domain-wide Delegation` and then click `Save`.
+        1. in the top left corner of the screen, click on the card-stack menu button, then click on `API Manager`, then click on `Credentials`.
+            1.  in the main part of the screen, the section labeled `OAuth 2.0 client IDs` now has two lines: one for the OAuth2 client (`Other`) and one for the `Service account client`.  The column to the far right lsts the Client ID for each client.  These Client IDs will be used in the next step. 
+1. Authorize the API scopes for use with GAM in the Admin Console
+    1. In this step, you will switch between the Developer's console and the domain's Admin console.  To access the Admin console, you must use an account with domain super-admin account or an account with delegated Security rights.  The Developer's console window must be logged into the account in which the project was created.  These can be the same account or different accounts.
+    1. Authorize scopes for OAuth2
+        1. in the Developer’s console [console.developers.google.com](http://console.developers.google.com), click on the "card-stack menu" button in the top left corner. In the slide-out menu click on `API Manager`
+![gam-58](https://cloud.githubusercontent.com/assets/1683475/11798255/d2ae9468-a28e-11e5-8f6f-b7b492cbc19b.png)
+        1. in the left side-menu, click on `Credentials`
+        1. the page now lists two IDs in the `OAuth 2.0 Client IDs` section
+            1. the OAuth client - type `Other`
+            1. the Service account - type `Service account client`
+        1. click and drag to select the `Client ID` for the OAuth client (type `Other`) and copy it (Control/Command-C).
+![gam-60](https://cloud.githubusercontent.com/assets/1683475/11798259/d2b077ce-a28e-11e5-992c-4d3e044ac610.png)
+        1. in another browser window or tab, log into Google Apps using a domain super-admin account
+        1. go to the [Google Apps Admin Console](http://admin.google.com)
+        1. click the `Security` icon  
+![gam23](https://cloud.githubusercontent.com/assets/1683475/11096322/07bd8492-885f-11e5-9365-55a2dead8455.png)
+        1. in the Admin Console, go to the Security section, click on `Show more`, then `Advanced settings`, then `Manage API client access`
+        1. near the top of the screen, paste the Client ID into the field labeled `Client Name`
+        1. select the entire list of _API scopes - OAuth2_ below, copy it (Control/Command-C) and paste it into the field labeled `One or More API Scopes` on the Admin Console screen
+        1. click the `Authorize` button 
+![gam26](https://cloud.githubusercontent.com/assets/1683475/11096329/07c82474-885f-11e5-9741-90121987b508.png)
+        1. in the list of projects and scopes, the OAuth2 Client ID will appear in the left column and the list of API scopes will appear in the right column 
+![gam-61](https://cloud.githubusercontent.com/assets/1683475/11919919/2953b4de-a725-11e5-9c00-dd8cc49d2d4c.png)
+    1. Authorize scopes for the service account
+        1. in the Developer's Console, return to the screen with the project's credentials listed
+        1. in the `OAuth 2.0 Client IDs` section, click and drag to select the Service Account's client ID and copy it (Control/Command-C).  The client ID is a long string of numbers and/or letters (but is not the same client ID as the OAuth client ID)
+        1. switch to the Admin Console and paste the client ID into the field labeled `Client Name`
+        1. select the entire list of _API scopes - Service Account_ below, copy it (Control/Command-C) and paste it into the field labeled `One or More API Scopes` on the Admin Console screen
+        1. click the `Authorize` button
+        1. in the list of projects and scopes, the Service Account ID will appear in the left column and the list of API scopes will appear in the right column 
+![gam-62](https://cloud.githubusercontent.com/assets/1683475/12075487/fda9ef9c-b147-11e5-8d7c-a2a417078f64.png)
+1. Run GAM to authorize the configuration
+    1. open a command line window and navigate to the folder that contains gam.exe or gam.py
+    1. run the command `gam oauth create`
+    1. the configuration options will be displayed.  Most API scopes will be selected by default. 
+        1. There is a limit to the number of API scopes that a project can have active.  If you need the services provided by one of the unselected APIs you must disable one of the other APIs (type its number and press `Enter`) and then selecting the required API (type its number and press `Enter`).
+        1. Choose the last option in the list (`Continue`): type its option number and press `Enter`.  
+![gam20](https://cloud.githubusercontent.com/assets/1683475/11096320/07ba411a-885f-11e5-9b68-2956e3b44475.png)
+    1. a browser window will open to display the confirmation screen.  
+        1. if the computer that you are running GAM on does not have a web browser, you can use a browser on another computer to complete this step.  On the other computer, enter the goo.gl short URL that is displayed in the command line window  
+![gam22](https://cloud.githubusercontent.com/assets/1683475/11096324/07c046f0-885f-11e5-9ece-2cc76b4bb59d.png)
+            * if you are replacing existing client_secrets.json and oauth2service.json files, it may be necessary to remove or rename your existing oauth2.txt file for the goo.gl short URL to be displayed
+    1. scroll to the bottom of the list of permissions and click `Allow` 
+![gam21](https://cloud.githubusercontent.com/assets/1683475/11096323/07be2bc2-885f-11e5-9822-35a6cd35b8e9.png)
+    1. the web page will report that the authentication flow has completed.
+    1. in the command line window, the GAM command will complete, and you will see information about the Google Apps domain
 
-<img src="https://cloud.githubusercontent.com/assets/1683475/11021172/d8027044-85fe-11e5-9ad4-c048ac1c85ad.png" align="right" width="300" >
 
-Another project: Lorem __ipsum dolor sit amet__, consectetur `adipisicing elit`, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.  
-
-<img src="https://cloud.githubusercontent.com/assets/4623536/8480856/0cca9682-20ae-11e5-8359-03392dcf732c.png" align="right" width="300">  
-
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-
-markdown:
-
-![gam01](https://cloud.githubusercontent.com/assets/1683475/11021172/d8027044-85fe-11e5-9ad4-c048ac1c85ad.png)
+GAM is now ready for use.
 
 
-1. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec et rhoncus nisi. Donec malesuada leo id tempor lacinia. Aliquam euismod nisl vel lorem egestas, non aliquam nisi cursus. In hac habitasse platea dictumst. Duis vel dolor eget nibh pretium tempus pulvinar eu odio. In ultricies, purus id dictum volutpat, sem quam hendrerit elit, at rhoncus mauris erat eu mi. Vestibulum interdum sem quis sem imperdiet, vel hendrerit lectus porta. Morbi at tellus eleifend, imperdiet velit in, volutpat risus. Maecenas orci ligula, bibendum in ipsum at, sagittis aliquam lorem. Suspendisse accumsan tellus eu vulputate malesuada. Vivamus faucibus dapibus tellus ac posuere. Nam lorem lacus, volutpat vitae elementum vitae, semper non libero. Praesent feugiat tempus dolor a faucibus. Nam tincidunt dui pulvinar velit hendrerit, id fermentum mauris ornare.
+API scopes - OAuth2:
 
-1. Sed ut metus vel nisl condimentum condimentum. Cras elementum mattis ligula sit amet sodales. Vivamus posuere bibendum lacus sit amet feugiat. Maecenas nec porttitor quam. Nam ligula augue, ultricies et mi non, dictum viverra eros. Cras laoreet nisi non ante porttitor hendrerit nec sed enim. Donec tempor vel massa nec consectetur. Suspendisse euismod vestibulum blandit. Mauris eu enim sed nunc ullamcorper scelerisque. Vivamus cursus, tellus at laoreet sollicitudin, erat massa ullamcorper neque, eget vehicula diam lectus vitae eros. Donec molestie eros eget lacinia pretium. Fusce tincidunt scelerisque massa, vitae suscipit elit semper quis. Vestibulum aliquam tincidunt nisi eget convallis. Donec sit amet mauris libero.
+````
+https://www.googleapis.com/auth/calendar, 
+https://mail.google.com/, 
+https://www.googleapis.com/auth/activity, 
+https://www.googleapis.com/auth/drive, 
+https://www.googleapis.com/auth/plus.login, 
+https://www.googleapis.com/auth/plus.me, 
+https://www.googleapis.com/auth/siteverification, 
+https://www.googleapis.com/auth/cloudprint, 
+https://www.googleapis.com/auth/classroom.rosters, 
+https://www.googleapis.com/auth/classroom.courses, 
+https://www.googleapis.com/auth/classroom.profile.emails, 
+https://www.googleapis.com/auth/classroom.profile.photos, 
+https://www.googleapis.com/auth/admin.datatransfer, 
+https://www.googleapis.com/auth/admin.directory.customer, 
+https://www.googleapis.com/auth/admin.directory.domain,
+https://www.googleapis.com/auth/admin.directory.resource.calendar
+````
 
-    Ut facilisis imperdiet ex et tristique. Aliquam tristique porta egestas. Curabitur cursus risus justo, fringilla gravida purus elementum in. Maecenas eu luctus turpis. Donec lacinia suscipit tristique. Integer et fermentum velit. Vestibulum id tempus nisi. Nam id turpis non velit malesuada suscipit. Vestibulum porttitor turpis lorem. Donec hendrerit auctor metus eu maximus.
+API scopes - Service Account:
 
-    Ut consectetur imperdiet quam, ut pulvinar massa ornare eget. Aenean tincidunt porta nisl. In interdum sem non purus faucibus cursus. Duis diam magna, sollicitudin ac mauris vitae, viverra sagittis velit. Aliquam congue ex vel volutpat dictum. Aliquam et rutrum ligula. Vivamus lacinia posuere libero, non fermentum neque finibus vel. Proin a vulputate massa. Sed odio ligula, ultricies a nibh vitae, dignissim ultricies orci. Morbi bibendum dolor justo, vel mollis metus pharetra eu. Fusce id nunc elementum, aliquet erat in, tempus diam. In tortor arcu, fermentum quis purus a, volutpat condimentum quam.
+````
+https://mail.google.com/,
+https://www.googleapis.com/auth/activity,
+https://www.googleapis.com/auth/calendar,
+https://www.googleapis.com/auth/drive
+````
 
-    Suspendisse fringilla leo posuere, facilisis tortor in, tempor arcu. Maecenas eu ultricies ipsum. Nulla viverra tellus sit amet leo tempus sodales. Duis porttitor rhoncus purus, nec interdum erat tincidunt id. In fermentum pharetra est, quis scelerisque neque feugiat sit amet. Etiam eu lacus egestas, dictum justo sit amet, vehicula dui. Aenean vehicula ipsum nec tortor accumsan aliquet. Integer laoreet sed mi in suscipit. Fusce at sapien bibendum, scelerisque mauris eu, ornare justo. Proin gravida metus id felis feugiat, eu molestie odio condimentum. Fusce blandit non purus at laoreet.
 
-1. Ut facilisis imperdiet ex et tristique. Aliquam tristique porta egestas. Curabitur cursus risus justo, fringilla gravida purus elementum in. Maecenas eu luctus turpis. Donec lacinia suscipit tristique. Integer et fermentum velit. Vestibulum id tempus nisi. Nam id turpis non velit malesuada suscipit. Vestibulum porttitor turpis lorem. Donec hendrerit auctor metus eu maximus.
+From time to time, Google changes one or more of the tools used in this process.  Some of the steps may change, or what you see on the screen may differ from what is shown here.  Please post a comment in the discussion forum if you find an outdated or incorrect instruction (or just fix it - anyone can edit the wiki).
