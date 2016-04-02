@@ -16,9 +16,9 @@ To use GAM, you need to create your own client\_secrets.json and oauth2service.j
     1. point your web browser to [console.developers.google.com](http://console.developers.google.com)
     1. click on the drop-down menu near the top right of the screen.  Depending on your previous activity in the Developer's console, the selector may 
 read `Go to project`, `Create a project`, or it may show the name of a recently accessed project.  In the menu, choose `Create a project...` 
---gam-70--
+![gam-70](https://cloud.githubusercontent.com/assets/1683475/14229300/1c69ca88-f8f6-11e5-8e95-eefca3665b76.png)
     1. enter a project name.  Make the name distinctive and easily identifiable as a GAM project.  The name must be between 4 and 30 characters 
---gam-71--
+![gam-71](https://cloud.githubusercontent.com/assets/1683475/14229301/1c77db96-f8f6-11e5-9dc3-a710576b1e0a.png)
     1. click the `Create` button
     1. within a few second, your project will be created and the web page will switch to that project
 1. Authorize specific APIs to work with GAM
@@ -71,29 +71,29 @@ read `Go to project`, `Create a project`, or it may show the name of a recently 
 ![gam15](https://cloud.githubusercontent.com/assets/1683475/11096317/07b2dac4-885f-11e5-9283-bd7cc7141aff.png)
     1. create oauth2service.json
         1. near the top left of the screen, click on the `Create credentials` button and select `Service account key` 
---gam-78--
+![gam-78](https://cloud.githubusercontent.com/assets/1683475/14229302/1c89eb56-f8f6-11e5-82ba-fae6633212cd.png)
         1. under the label `Service account`, click the menu and select `New service account`.
---gam-81--
+![gam-81](https://cloud.githubusercontent.com/assets/1683475/14229303/1c9bef68-f8f6-11e5-8c58-9ec5f40aed00.png)
         1. enter a name for the service account.  It can be the same name as the project.
         1. select the `JSON` key type 
         1. click the `Create` button
---gam-82--
+![gam-82](https://cloud.githubusercontent.com/assets/1683475/14229304/1ca8cab2-f8f6-11e5-8388-83aeaaa7d791.png)
 ![gam-57](https://cloud.githubusercontent.com/assets/1683475/11798258/d2afd224-a28e-11e5-9d0e-64466ef3348f.png)
         1. a file download will start automatically.  Save the file to the same folder as GAM.exe or GAM.py and rename the file to *`oauth2service.json`* 
 ![gam19](https://cloud.githubusercontent.com/assets/1683475/11096321/07bd277c-885f-11e5-9aeb-07df368265e2.png)
         1. in the pop-up dialog, click `Close`
     1. There are now two sections in the screen - `OAuth 2.0 client IDs` and `Service account keys`.  At the far right of the `Service account keys` section, click on `Manage service accounts`.
---gam-83--
+![gam-83](https://cloud.githubusercontent.com/assets/1683475/14229293/1c131454-f8f6-11e5-917f-2fa47ad47ffd.png)
         1. on the next screen, find the line with the name of the service account you just created.  At the far right of that line, click on the 3-dots button and select `Edit`.
---gam-84--
+![gam-84](https://cloud.githubusercontent.com/assets/1683475/14229294/1c1ebc3c-f8f6-11e5-9aab-8d9e6a9095c2.png)
         1. in the pop-up dialog, check the box to `Enable Google Apps Domain-wide Delegation` and then click `Save`.
---gam-85--
+![gam-85](https://cloud.githubusercontent.com/assets/1683475/14229295/1c2b2396-f8f6-11e5-83d1-bd66b5ef703c.png)
         1. in the top left corner of the screen, click on the card-stack menu button, then click on `API Manager`, then click on `Credentials`.
---gam-89--
---gam-90--
---gam-91--
+![gam-89](https://cloud.githubusercontent.com/assets/1683475/14229296/1c36a98c-f8f6-11e5-8380-7db03a84c370.png)
+![gam-90](https://cloud.githubusercontent.com/assets/1683475/14229297/1c4364ba-f8f6-11e5-82c5-dc9f84855b65.png)
+![gam-91](https://cloud.githubusercontent.com/assets/1683475/14229298/1c4faf9a-f8f6-11e5-8340-79159289bce2.png)
             1.  in the main part of the screen, the section labeled `OAuth 2.0 client IDs` now has two lines: one for the OAuth2 client (`Other`) and one for the `Service account client`.  The column to the far right lsts the Client ID for each client.  These Client IDs will be used in the next step. 
---gam-92--
+![gam-92](https://cloud.githubusercontent.com/assets/1683475/14229299/1c5cbdde-f8f6-11e5-862d-afbd2f3f132f.png)
 1. Authorize the API scopes for use with GAM in the Admin Console
     1. In this step, you will switch between the Developer's console and the domain's Admin console.  To access the Admin console, you must use an account with domain super-admin account or an account with delegated Security rights.  The Developer's console window must be logged into the account in which the project was created.  These can be the same account or different accounts.
     1. Authorize scopes for OAuth2
