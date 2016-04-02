@@ -14,8 +14,9 @@ To use GAM, you need to create your own client\_secrets.json and oauth2service.j
 1. Log into Google Apps. The account does not need to be in your Google Apps domain or have any special rights.
 1. Create a Google API Project 
     1. point your web browser to [console.developers.google.com](http://console.developers.google.com)
-    1. click on the drop-down menu near the top right of the screen.  Depending on your previous activity in the Developer's console, the selector may read `Select a project`, `Create a project`, or it may show the name of a recently accessed project.  In the menu, choose `Create a project...` 
-![gam-31](https://cloud.githubusercontent.com/assets/1683475/11098097/51366f22-8868-11e5-929a-601fa481fcc4.png)
+    1. click on the drop-down menu near the top right of the screen.  Depending on your previous activity in the Developer's console, the selector may 
+read `Go to project`, `Create a project`, or it may show the name of a recently accessed project.  In the menu, choose `Create a project...` 
+<<gam-70>>
     1. enter a project name.  Make the name distinctive and easily identifiable as a GAM project.  The name must be between 4 and 30 characters 
 ![gam02](https://cloud.githubusercontent.com/assets/1683475/11096331/07cda872-885f-11e5-9061-f7db2e18183b.png)
     1. if required, select an email preference and check the box to agree to the terms 
