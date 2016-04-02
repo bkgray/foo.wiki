@@ -16,9 +16,7 @@ To use GAM, you need to create your own client\_secrets.json and oauth2service.j
     1. point your web browser to [console.developers.google.com](http://console.developers.google.com)
     1. click on the drop-down menu near the top right of the screen.  Depending on your previous activity in the Developer's console, the selector may 
 read `Go to project`, `Create a project`, or it may show the name of a recently accessed project.  In the menu, choose `Create a project...`
-
 ![gam-70](https://cloud.githubusercontent.com/assets/1683475/14229300/1c69ca88-f8f6-11e5-8e95-eefca3665b76.png)
-
     1. enter a project name.  Make the name distinctive and easily identifiable as a GAM project.  The name must be between 4 and 30 characters 
 ![gam-71](https://cloud.githubusercontent.com/assets/1683475/14229301/1c77db96-f8f6-11e5-9dc3-a710576b1e0a.png)
     1. click the `Create` button
