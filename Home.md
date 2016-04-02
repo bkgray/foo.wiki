@@ -16,10 +16,10 @@ To use GAM, you need to create your own client\_secrets.json and oauth2service.j
     1. point your web browser to [console.developers.google.com](http://console.developers.google.com)
     1. click on the drop-down menu near the top right of the screen.  Depending on your previous activity in the Developer's console, the selector may 
 read `Go to project`, `Create a project`, or it may show the name of a recently accessed project.
-    1. In the menu, choose `Create a project...`
 ![gam-70](https://cloud.githubusercontent.com/assets/1683475/14229300/1c69ca88-f8f6-11e5-8e95-eefca3665b76.png)
-    1. enter a project name.  Make the name distinctive and easily identifiable as a GAM project.  The name must be between 4 and 30 characters 
-![gam-71](https://cloud.githubusercontent.com/assets/1683475/14229301/1c77db96-f8f6-11e5-9dc3-a710576b1e0a.png)
+    1. in the menu, choose `Create a project...`
+    1. enter a project name.  Make the name distinctive and easily identifiable as a GAM project.  The name must be between 4 and 30 characters
+        ![gam-71](https://cloud.githubusercontent.com/assets/1683475/14229301/1c77db96-f8f6-11e5-9dc3-a710576b1e0a.png)
     1. click the `Create` button
     1. within a few second, your project will be created and the web page will switch to that project
 1. Authorize specific APIs to work with GAM
@@ -33,9 +33,9 @@ read `Go to project`, `Create a project`, or it may show the name of a recently 
         1. repeat for all listed APIs
         1. wait for all of the APIs to be disabled
     1. near the top of the page, click on `Google APIs` 
-![gam07](https://cloud.githubusercontent.com/assets/1683475/11096309/07a487f8-885f-11e5-99ef-487cdfdeb496.png)
     1. enable the APIs listed below
         1. in the search box, start typing the the first few letters of the name of an API, then click on that API
+![gam07](https://cloud.githubusercontent.com/assets/1683475/11096309/07a487f8-885f-11e5-99ef-487cdfdeb496.png)
         1. in the next screen, click on `Enable API` 
 ![gam08](https://cloud.githubusercontent.com/assets/1683475/11096310/07a599a4-885f-11e5-9896-23364582e79a.png)
         1. when the screen confirms that the API is enabled, click the arrow to return to the list of all Google APIs
@@ -57,10 +57,10 @@ read `Go to project`, `Create a project`, or it may show the name of a recently 
         1. in the top menu, click on `OAuth consent screen`
 ![gam-50](https://cloud.githubusercontent.com/assets/1683475/11798257/d2af222a-a28e-11e5-90dd-67e3dbbe3123.png)
         1. enter a _Product name_.  It can be the same project name that you used previously  
-![gam11](https://cloud.githubusercontent.com/assets/1683475/11096312/07a61654-885f-11e5-9697-cb581fe094fe.png)
+![gam-74](https://cloud.githubusercontent.com/assets/1683475/14229406/c501aa6a-f8f8-11e5-84ae-0f6aabfe056c.png)
         1. at the bottom of the screen, click `Save` 
         1. on the next screen, in the center of the screen, click on `Create credentials` and choose `OAuth client ID`
-![gam-51](https://cloud.githubusercontent.com/assets/1683475/11798260/d2b8b9b6-a28e-11e5-8228-9812fe53ac95.png)     
+![gam-75](https://cloud.githubusercontent.com/assets/1683475/14229405/c5013c2e-f8f8-11e5-84f5-3351968ec5e3.png)     
         1. on the next screen, change the `Application type` to `Other`, enter a name, and click `Create`.  
 ![gam-36](https://cloud.githubusercontent.com/assets/1683475/11098096/5134ff2a-8868-11e5-9f20-1c36b8720bf1.png) 
         1. click the `Save` button.
